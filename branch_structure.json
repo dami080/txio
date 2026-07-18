@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/129-import-curl-and-file",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/129-import-curl-and-file": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/129-import-curl-and-file",
+    "origin"
+  ]
+}
